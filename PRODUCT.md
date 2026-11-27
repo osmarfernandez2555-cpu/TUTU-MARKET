@@ -30,7 +30,7 @@ Stock vivo de una concesionaria real (Polo 52, Autopista Córdoba–Rosario) en 
 Tiene que verse como Tutu Automotores pero más moderno: logo de tutuautomotores.com (https://tutuautomotores.com/wp-content/uploads/2025/08/logo.svg), azul #003685 y verde #82B735 de la marca. Lema: «Vendemos distinto, vivimos mejor».
 
 ## Evidence on Hand
-- Calificación 4.9 en Google, cuatro sucursales y taller de alistamiento (fuente: tutuautomotores.com).
+- Calificación 4,8 en Google y una sola sucursal, en Polo 52 (Autopista Córdoba–Rosario), confirmado por Abel. La descripción de tutuautomotores.com (4.9, cuatro sucursales, taller) está desactualizada: no usarla.
 - No hay testimonios ni cifras de ventas cargadas para usar: no inventarlas.
 
 ## Product Principles
