@@ -1,0 +1,12 @@
+{
+  "name": "tutu-market",
+  "version": "1.0.0",
+  "description": "Tutu Market: web pública con el stock de Ruthina, sin precios",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -22,6 +22,14 @@ La consulta de precio y financiación va por WhatsApp.
    y licencia en la ficha). Se marcan como "Foto del modelo, no es la unidad".
 3. Si Commons no tiene nada: dibujo genérico marcado como ilustrativo.
 
+## Publicarlo en Railway con dominio propio
+
+1. Railway → New → GitHub Repo → TUTU-MARKET (sin variables: `server.js` solo sirve la página).
+2. Settings → Networking → Generate Domain, y editar el nombre (por ejemplo `tutu-market.up.railway.app`).
+3. Para un dominio propio (por ejemplo `market.tutuautomotores.com`): Settings → Networking → Custom Domain,
+   y cargar el CNAME que indica Railway en el DNS del dominio.
+No cambiar el dominio de compara-conejo: lo usan Ruthina, los bots y esta página para pedir los autos.
+
 ## Puesta en marcha
 
 1. En COMPARA-CONEJO: `market.js` en la raíz y, en `server.js`, después de la línea de promo100:

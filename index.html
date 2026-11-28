@@ -376,7 +376,9 @@ footer b{color:var(--ink);font-family:var(--f-d)}
 </footer>
 
 <script>
-var API = /railway\.app$|localhost|127\.0\.0\.1/.test(location.hostname) ? '' : 'https://compara-conejo-production.up.railway.app'
+// Los autos salen del servidor de Ruthina (compara-conejo). Si la página se abre desde ahí mismo (/market) usa rutas relativas;
+// desde GitHub Pages, un servicio propio de Railway o un dominio personalizado, va a compara-conejo.
+var API = /^compara-conejo[\w-]*\.up\.railway\.app$|^localhost$|^127\.0\.0\.1$/.test(location.hostname) ? '' : 'https://compara-conejo-production.up.railway.app'
 var qs = new URLSearchParams(location.search)
 var ADMIN = qs.has('admin')
 if (ADMIN) document.body.classList.add('isadmin')
